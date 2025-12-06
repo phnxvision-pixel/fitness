@@ -1,0 +1,68 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    
+    // ============================================
+    // USER PROFILE IMAGES
+    // ============================================
+    match /users/{userId}/profile/{fileName} {
+      // Alle eingeloggten User können lesen
+      allow read: if request.auth != null;
+      
+      // Nur der Besitzer kann hochladen
+      allow write: if request.auth.uid == userId
+                   // Max 5MB
+                   && request.resource.size < 5 * 1024 * 1024
+                   // Nur Bilder
+                   && request.resource.contentType.matches('image/.*');
+    }
+    
+    // ============================================
+    // PROGRESS PHOTOS
+    // ============================================
+    match /users/{userId}/progress/{fileName} {
+      // Nur Besitzer kann lesen/schreiben
+      allow read, write: if request.auth.uid == userId
+                         // Max 10MB
+                         && request.resource.size < 10 * 1024 * 1024
+                         // Bilder oder Videos
+                         && (request.resource.contentType.matches('image/.*')
+                             || request.resource.contentType.matches('video/.*'));
+    }
+    
+    // ============================================
+    // COMMUNITY POST IMAGES
+    // ============================================
+    match /community/{postId}/{fileName} {
+      // Alle können lesen
+      allow read: if true;
+      
+      // Nur eingeloggte User können hochladen
+      allow write: if request.auth != null
+                   // Max 5MB
+                   && request.resource.size < 5 * 1024 * 1024
+                   // Nur Bilder
+                   && request.resource.contentType.matches('image/.*');
+    }
+    
+    // ============================================
+    // WORKOUT VIDEOS (falls benötigt)
+    // ============================================
+    match /workouts/{workoutId}/videos/{fileName} {
+      // Alle können lesen
+      allow read: if true;
+      // Nur Admins können hochladen (später via Cloud Function)
+      allow write: if false;
+    }
+    
+    // ============================================
+    // TEMP UPLOADS (für Verarbeitung)
+    // ============================================
+    match /temp/{userId}/{fileName} {
+      // Temporäre Uploads (z.B. für AI-Analyse)
+      allow read, write: if request.auth.uid == userId
+                         && request.resource.size < 10 * 1024 * 1024;
+      // Auto-delete nach 24h (via Cloud Function)
+    }
+  }
+}

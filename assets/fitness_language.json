@@ -1,0 +1,2264 @@
+[
+  {
+    "screenID": "1",
+    "ScreenName": "WalkThroughScreen",
+    "keyword_data": [
+      {
+        "screenId": "1",
+        "keyword_id": 1,
+        "keyword_name": "lblWalkTitle1",
+        "keyword_value": "Finde das richtige Training \nf\u00fcr deine Bed\u00fcrfnisse"
+      },
+      {
+        "screenId": "1",
+        "keyword_id": 2,
+        "keyword_name": "lblWalkTitle2",
+        "keyword_value": "W\u00e4hle das richtige Training \n& Ern\u00e4hrungsplan, um fit zu bleiben."
+      },
+      {
+        "screenId": "1",
+        "keyword_id": 3,
+        "keyword_name": "lblWalkTitle3",
+        "keyword_value": "Verfolge einfach deine t\u00e4gliche Aktivit\u00e4t"
+      },
+      {
+        "screenId": "1",
+        "keyword_id": 4,
+        "keyword_name": "lblGetStarted",
+        "keyword_value": "Loslegen"
+      },
+      {
+        "screenId": "1",
+        "keyword_id": 5,
+        "keyword_name": "lblNext",
+        "keyword_value": "Weiter"
+      },
+      {
+        "screenId": "1",
+        "keyword_id": 6,
+        "keyword_name": "lblSkip",
+        "keyword_value": "\u00dcberspringen"
+      },
+      {
+        "screenId": "1",
+        "keyword_id": 231,
+        "keyword_name": "lblEmailIsInvalid",
+        "keyword_value": "E-Mail ist ung\u00fcltig"
+      }
+    ]
+  },
+  {
+    "screenID": "2",
+    "ScreenName": "SignInScreen",
+    "keyword_data": [
+      {
+        "screenId": "2",
+        "keyword_id": 7,
+        "keyword_name": "lblLogin",
+        "keyword_value": "Anmelden"
+      },
+      {
+        "screenId": "2",
+        "keyword_id": 8,
+        "keyword_name": "lblWelcomeBack",
+        "keyword_value": "Willkommen zur\u00fcck,"
+      },
+      {
+        "screenId": "2",
+        "keyword_id": 9,
+        "keyword_name": "lblWelcomeBackDesc",
+        "keyword_value": "Hallo, melde dich an, um fortzufahren!"
+      },
+      {
+        "screenId": "2",
+        "keyword_id": 10,
+        "keyword_name": "lblEmail",
+        "keyword_value": "E-Mail"
+      },
+      {
+        "screenId": "2",
+        "keyword_id": 11,
+        "keyword_name": "lblEnterEmail",
+        "keyword_value": "E-Mail eingeben"
+      },
+      {
+        "screenId": "2",
+        "keyword_id": 12,
+        "keyword_name": "lblPassword",
+        "keyword_value": "Passwort"
+      },
+      {
+        "screenId": "2",
+        "keyword_id": 13,
+        "keyword_name": "lblEnterPassword",
+        "keyword_value": "Passwort eingeben"
+      },
+      {
+        "screenId": "2",
+        "keyword_id": 14,
+        "keyword_name": "lblRememberMe",
+        "keyword_value": "Angemeldet bleiben"
+      },
+      {
+        "screenId": "2",
+        "keyword_id": 15,
+        "keyword_name": "lblForgotPassword",
+        "keyword_value": "Passwort vergessen?"
+      },
+      {
+        "screenId": "2",
+        "keyword_id": 16,
+        "keyword_name": "lblOr",
+        "keyword_value": "Oder"
+      },
+      {
+        "screenId": "2",
+        "keyword_id": 17,
+        "keyword_name": "lblNewUser",
+        "keyword_value": "Neuer Benutzer?"
+      },
+      {
+        "screenId": "2",
+        "keyword_id": 18,
+        "keyword_name": "lblRegisterNow",
+        "keyword_value": "Jetzt registrieren"
+      },
+      {
+        "screenId": "2",
+        "keyword_id": 19,
+        "keyword_name": "lblContactAdmin",
+        "keyword_value": "Administrator kontaktieren"
+      }
+    ]
+  },
+  {
+    "screenID": "3",
+    "ScreenName": "SignUpStep1Component",
+    "keyword_data": [
+      {
+        "screenId": "3",
+        "keyword_id": 20,
+        "keyword_name": "lblTellUsAboutYourself",
+        "keyword_value": "Erz\u00e4hl uns etwas \u00fcber dich!"
+      },
+      {
+        "screenId": "3",
+        "keyword_id": 21,
+        "keyword_name": "lblFirstName",
+        "keyword_value": "Vorname"
+      },
+      {
+        "screenId": "3",
+        "keyword_id": 22,
+        "keyword_name": "lblEnterFirstName",
+        "keyword_value": "Vorname eingeben"
+      },
+      {
+        "screenId": "3",
+        "keyword_id": 23,
+        "keyword_name": "lblLastName",
+        "keyword_value": "Nachname"
+      },
+      {
+        "screenId": "3",
+        "keyword_id": 24,
+        "keyword_name": "lblEnterLastName",
+        "keyword_value": "Nachname eingeben"
+      },
+      {
+        "screenId": "3",
+        "keyword_id": 25,
+        "keyword_name": "lblPhoneNumber",
+        "keyword_value": "Telefonnummer"
+      },
+      {
+        "screenId": "3",
+        "keyword_id": 26,
+        "keyword_name": "lblEnterPhoneNumber",
+        "keyword_value": "Telefonnummer eingeben"
+      },
+      {
+        "screenId": "3",
+        "keyword_id": 27,
+        "keyword_name": "lblConfirmPassword",
+        "keyword_value": "Passwort best\u00e4tigen"
+      },
+      {
+        "screenId": "3",
+        "keyword_id": 28,
+        "keyword_name": "lblEnterConfirmPwd",
+        "keyword_value": "Passwort best\u00e4tigen eingeben"
+      },
+      {
+        "screenId": "3",
+        "keyword_id": 29,
+        "keyword_name": "errorPwdLength",
+        "keyword_value": "Passwortl\u00e4nge muss mehr als 6 Zeichen betragen"
+      },
+      {
+        "screenId": "3",
+        "keyword_id": 30,
+        "keyword_name": "errorPwdMatch",
+        "keyword_value": "Beide Passw\u00f6rter m\u00fcssen \u00fcbereinstimmen"
+      },
+      {
+        "screenId": "3",
+        "keyword_id": 31,
+        "keyword_name": "lblAlreadyAccount",
+        "keyword_value": "Hast du bereits ein Konto?"
+      }
+    ]
+  },
+  {
+    "screenID": "4",
+    "ScreenName": "SignUpStep2Component",
+    "keyword_data": [
+      {
+        "screenId": "4",
+        "keyword_id": 32,
+        "keyword_name": "lblWhtGender",
+        "keyword_value": "Was ist dein Geschlecht?"
+      },
+      {
+        "screenId": "4",
+        "keyword_id": 33,
+        "keyword_name": "lblMale",
+        "keyword_value": "M\u00e4nnlich"
+      },
+      {
+        "screenId": "4",
+        "keyword_id": 34,
+        "keyword_name": "lblFemale",
+        "keyword_value": "Weiblich"
+      }
+    ]
+  },
+  {
+    "screenID": "5",
+    "ScreenName": "SignUpStep3Component",
+    "keyword_data": [
+      {
+        "screenId": "5",
+        "keyword_id": 35,
+        "keyword_name": "lblHowOld",
+        "keyword_value": "Wie alt bist du?"
+      }
+    ]
+  },
+  {
+    "screenID": "6",
+    "ScreenName": "SignUpStep4Component",
+    "keyword_data": [
+      {
+        "screenId": "6",
+        "keyword_id": 36,
+        "keyword_name": "lblLetUsKnowBetter",
+        "keyword_value": "Lass uns dich besser kennenlernen"
+      },
+      {
+        "screenId": "6",
+        "keyword_id": 37,
+        "keyword_name": "lblWeight",
+        "keyword_value": "Gewicht"
+      },
+      {
+        "screenId": "6",
+        "keyword_id": 38,
+        "keyword_name": "lblEnterWeight",
+        "keyword_value": "Gewicht eingeben"
+      },
+      {
+        "screenId": "6",
+        "keyword_id": 39,
+        "keyword_name": "lblHeight",
+        "keyword_value": "Gr\u00f6\u00dfe"
+      },
+      {
+        "screenId": "6",
+        "keyword_id": 40,
+        "keyword_name": "lblEnterHeight",
+        "keyword_value": "Gr\u00f6\u00dfe eingeben"
+      },
+      {
+        "screenId": "6",
+        "keyword_id": 41,
+        "keyword_name": "lblDone",
+        "keyword_value": "Fertig"
+      },
+      {
+        "screenId": "6",
+        "keyword_id": 42,
+        "keyword_name": "lblLbs",
+        "keyword_value": "LBS"
+      },
+      {
+        "screenId": "6",
+        "keyword_id": 43,
+        "keyword_name": "lblKg",
+        "keyword_value": "KG"
+      },
+      {
+        "screenId": "6",
+        "keyword_id": 44,
+        "keyword_name": "lblCm",
+        "keyword_value": "CM"
+      },
+      {
+        "screenId": "6",
+        "keyword_id": 45,
+        "keyword_name": "lblFeet",
+        "keyword_value": "FUSS"
+      }
+    ]
+  },
+  {
+    "screenID": "7",
+    "ScreenName": "DashboardScreen",
+    "keyword_data": [
+      {
+        "screenId": "7",
+        "keyword_id": 46,
+        "keyword_name": "lblHome",
+        "keyword_value": "Startseite"
+      },
+      {
+        "screenId": "7",
+        "keyword_id": 47,
+        "keyword_name": "lblDiet",
+        "keyword_value": "Ern\u00e4hrung"
+      },
+      {
+        "screenId": "7",
+        "keyword_id": 48,
+        "keyword_name": "lblShop",
+        "keyword_value": "Shop"
+      },
+      {
+        "screenId": "7",
+        "keyword_id": 232,
+        "keyword_name": "lblReport",
+        "keyword_value": "Metriken"
+      },
+      {
+        "screenId": "7",
+        "keyword_id": 49,
+        "keyword_name": "lblProfile",
+        "keyword_value": "Profil"
+      },
+      {
+        "screenId": "7",
+        "keyword_id": 50,
+        "keyword_name": "lblTapBackAgainToLeave",
+        "keyword_value": "Tippe erneut zur\u00fcck, um zu verlassen"
+      }
+    ]
+  },
+  {
+    "screenID": "8",
+    "ScreenName": "HomeScreen",
+    "keyword_data": [
+      {
+        "screenId": "8",
+        "keyword_id": 51,
+        "keyword_name": "lblHey",
+        "keyword_value": "Hey,"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 52,
+        "keyword_name": "lblHomeWelMsg",
+        "keyword_value": "Bleib immer gesund"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 53,
+        "keyword_name": "lblSearch",
+        "keyword_value": "Suche"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 54,
+        "keyword_name": "lblBodyPartExercise",
+        "keyword_value": "K\u00f6rperteil-\u00dcbungen"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 55,
+        "keyword_name": "lblEquipmentsExercise",
+        "keyword_value": "Ger\u00e4te-basierte \u00dcbungen"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 56,
+        "keyword_name": "lblWorkouts",
+        "keyword_value": "Workouts"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 57,
+        "keyword_name": "lblLevels",
+        "keyword_value": "Workout-Level"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 202,
+        "keyword_name": "lblTips",
+        "keyword_value": "Tipps"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 238,
+        "keyword_name": "lblLevel",
+        "keyword_value": "Level"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 241,
+        "keyword_name": "lblDay",
+        "keyword_value": "Tag"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 246,
+        "keyword_name": "lblUpdateNow",
+        "keyword_value": "Jetzt aktualisieren"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 247,
+        "keyword_name": "lblUpdateAvailable",
+        "keyword_value": "Update verf\u00fcgbar"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 248,
+        "keyword_name": "lblUpdateNote",
+        "keyword_value": "Eine neue Version ist bereit! Aktualisiere jetzt f\u00fcr die neuesten Funktionen und Verbesserungen."
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 249,
+        "keyword_name": "lblGameOver",
+        "keyword_value": "Spiel vorbei!"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 250,
+        "keyword_name": "lblMainMenu",
+        "keyword_value": "Hauptmen\u00fc"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 251,
+        "keyword_name": "lblBetterLuckNextTime",
+        "keyword_value": "Viel Gl\u00fcck beim n\u00e4chsten Mal!"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 252,
+        "keyword_name": "lblExit",
+        "keyword_value": "Beenden"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 253,
+        "keyword_name": "lblMightyBrainWorkout",
+        "keyword_value": "M\u00e4chtiges Gehirntraining"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 254,
+        "keyword_name": "lblGameTitle",
+        "keyword_value": "Finde eine andere Farbe, um das Gehirntraining zu pr\u00fcfen"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 255,
+        "keyword_name": "lblStart",
+        "keyword_value": "Start"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 256,
+        "keyword_name": "lblPleaseWait",
+        "keyword_value": "Bitte warten"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 257,
+        "keyword_name": "lblHoursAfterPlayAgain",
+        "keyword_value": "Stunden sp\u00e4ter erneut spielen"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 258,
+        "keyword_name": "lblBuildMuscle",
+        "keyword_value": "Muskeln aufbauen"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 259,
+        "keyword_name": "lblKeepFit",
+        "keyword_value": "Fit bleiben"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 260,
+        "keyword_name": "lblLoseWeight",
+        "keyword_value": "Gewicht verlieren"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 261,
+        "keyword_name": "lblFirstDescriptions1",
+        "keyword_value": "Geringeres Gewicht mit h\u00f6heren Wiederholungen und Arbeit an mittleren und kleinen Muskeln"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 262,
+        "keyword_name": "lblFirstDescriptions2",
+        "keyword_value": "Beginne mit grundlegenden Muskeltrainingspl\u00e4nen und halte deine Muskeln fit und straff"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 263,
+        "keyword_name": "lblFirstDescriptions3",
+        "keyword_value": "Geringeres Gewicht mit h\u00f6heren Wiederholungen und k\u00fcrzeren Pausenzeiten mit Cardio-\u00dcbungen"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 264,
+        "keyword_name": "lblTotallyNewbie",
+        "keyword_value": "Totaler Anf\u00e4nger"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 265,
+        "keyword_name": "lblBeginner",
+        "keyword_value": "Anf\u00e4nger"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 266,
+        "keyword_name": "lblIntermediate",
+        "keyword_value": "Fortgeschritten"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 267,
+        "keyword_name": "lblAdvanced",
+        "keyword_value": "Profi"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 268,
+        "keyword_name": "LblSecDesc1",
+        "keyword_value": "Ich habe noch nie trainiert"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 269,
+        "keyword_name": "LblSecDesc2",
+        "keyword_value": "Ich habe schon trainiert, aber nicht ernsthaft"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 270,
+        "keyword_name": "LblSecDesc3",
+        "keyword_value": "Ich habe schon trainiert"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 271,
+        "keyword_name": "LblSecDesc4",
+        "keyword_value": "Ich trainiere seit Jahren"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 272,
+        "keyword_name": "lblNoEquipment",
+        "keyword_value": "Keine Ausr\u00fcstung"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 273,
+        "keyword_name": "lblDumbbells",
+        "keyword_value": "Hanteln"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 274,
+        "keyword_name": "lblGarageGym",
+        "keyword_value": "Garagen-Fitnessstudio"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 275,
+        "keyword_name": "lblFullGym",
+        "keyword_value": "Volles Fitnessstudio"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 276,
+        "keyword_name": "lblCustom",
+        "keyword_value": "Benutzerdefiniert"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 277,
+        "keyword_name": "lblThirdDescriptions1",
+        "keyword_value": "Heimtraining mit K\u00f6rpergewichts\u00fcbungen"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 278,
+        "keyword_name": "lblThirdDescriptions2",
+        "keyword_value": "Nur \u00dcbungen mit Hanteln und K\u00f6rpergewicht"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 279,
+        "keyword_name": "lblThirdDescriptions3",
+        "keyword_value": "\u00dcbungen mit Langhantel, Hantel und K\u00f6rpergewicht"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 280,
+        "keyword_name": "lblThirdDescriptions4",
+        "keyword_value": "Alle \u00dcbungen mit Maschinen, Langhantel und allem"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 281,
+        "keyword_name": "lblThirdDescriptions5",
+        "keyword_value": "W\u00e4hle die Ausr\u00fcstung, die du hast oder verwenden m\u00f6chtest"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 282,
+        "keyword_name": "lblHomeScreenTitle",
+        "keyword_value": "Gib deine Gr\u00f6\u00dfe, Gewicht, Geschlecht und Alter ein, um erweiterte Funktionen zu nutzen."
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 307,
+        "keyword_name": "lblRepsWeight",
+        "keyword_value": "Wdh-Gewicht"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 309,
+        "keyword_name": "lblLeaderboard",
+        "keyword_value": "Bestenliste"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 308,
+        "keyword_name": "lblRest",
+        "keyword_value": "Pause"
+      }
+    ]
+  },
+  {
+    "screenID": "9",
+    "ScreenName": "EditProfileScreen",
+    "keyword_data": [
+      {
+        "screenId": "9",
+        "keyword_id": 58,
+        "keyword_name": "lblEditProfile",
+        "keyword_value": "Profil bearbeiten"
+      },
+      {
+        "screenId": "9",
+        "keyword_id": 59,
+        "keyword_name": "lblAge",
+        "keyword_value": "Alter"
+      },
+      {
+        "screenId": "9",
+        "keyword_id": 60,
+        "keyword_name": "lblEnterAge",
+        "keyword_value": "Alter eingeben"
+      },
+      {
+        "screenId": "9",
+        "keyword_id": 61,
+        "keyword_name": "lblGender",
+        "keyword_value": "Geschlecht"
+      },
+      {
+        "screenId": "9",
+        "keyword_id": 62,
+        "keyword_name": "lblSave",
+        "keyword_value": "Speichern"
+      },
+      {
+        "screenId": "9",
+        "keyword_id": 215,
+        "keyword_name": "lblTipsInst",
+        "keyword_value": "Tipps & Anleitungen"
+      }
+    ]
+  },
+  {
+    "screenID": "10",
+    "ScreenName": "NotificationScreen",
+    "keyword_data": [
+      {
+        "screenId": "10",
+        "keyword_id": 63,
+        "keyword_name": "lblNotifications",
+        "keyword_value": "Benachrichtigungen"
+      },
+      {
+        "screenId": "10",
+        "keyword_id": 64,
+        "keyword_name": "lblNotificationEmpty",
+        "keyword_value": "Keine neuen Benachrichtigungen"
+      },
+      {
+        "screenId": "10",
+        "keyword_id": 210,
+        "keyword_name": "lblRepeat",
+        "keyword_value": "Wiederholen"
+      }
+    ]
+  },
+  {
+    "screenID": "11",
+    "ScreenName": "SearchScreen",
+    "keyword_data": [
+      {
+        "screenId": "11",
+        "keyword_id": 65,
+        "keyword_name": "lblSearchExercise",
+        "keyword_value": "\u00dcbung suchen"
+      },
+      {
+        "screenId": "11",
+        "keyword_id": 66,
+        "keyword_name": "lblExerciseNoFound",
+        "keyword_value": "Entschuldigung, keine \u00dcbung gefunden"
+      },
+      {
+        "screenId": "11",
+        "keyword_id": 67,
+        "keyword_name": "lblAll",
+        "keyword_value": "Alle"
+      },
+      {
+        "screenId": "11",
+        "keyword_id": 68,
+        "keyword_name": "lblNoFoundData",
+        "keyword_value": "Keine Daten gefunden"
+      },
+      {
+        "screenId": "11",
+        "keyword_id": 69,
+        "keyword_name": "lblDuration",
+        "keyword_value": "Dauer"
+      }
+    ]
+  },
+  {
+    "screenID": "12",
+    "ScreenName": "SubscribeScreen",
+    "keyword_data": [
+      {
+        "screenId": "12",
+        "keyword_id": 70,
+        "keyword_name": "lblPackageTitle",
+        "keyword_value": "Werde Premium, erhalte unbegrenzten Zugang"
+      },
+      {
+        "screenId": "12",
+        "keyword_id": 71,
+        "keyword_name": "lblPackageTitle1",
+        "keyword_value": "Genie\u00dfe Workout-Zugang ohne Werbung und Einschr\u00e4nkungen"
+      },
+      {
+        "screenId": "12",
+        "keyword_id": 72,
+        "keyword_name": "lblMonth",
+        "keyword_value": "Monat"
+      },
+      {
+        "screenId": "12",
+        "keyword_id": 73,
+        "keyword_name": "lblYear",
+        "keyword_value": "Jahr"
+      },
+      {
+        "screenId": "12",
+        "keyword_id": 74,
+        "keyword_name": "lblSubscribe",
+        "keyword_value": "Abonnieren"
+      },
+      {
+        "screenId": "12",
+        "keyword_id": 75,
+        "keyword_name": "lblSelectPlanToContinue",
+        "keyword_value": "W\u00e4hle einen Plan, um fortzufahren"
+      },
+      {
+        "screenId": "12",
+        "keyword_id": 76,
+        "keyword_name": "lblSubscriptionPlans",
+        "keyword_value": "Abonnementpl\u00e4ne"
+      },
+      {
+        "screenId": "12",
+        "keyword_id": 77,
+        "keyword_name": "lblActive",
+        "keyword_value": "Aktiv"
+      },
+      {
+        "screenId": "12",
+        "keyword_id": 78,
+        "keyword_name": "lblHistory",
+        "keyword_value": "Verlauf"
+      },
+      {
+        "screenId": "12",
+        "keyword_id": 79,
+        "keyword_name": "lblSubscriptionMsg",
+        "keyword_value": "Du hast noch nicht abonniert"
+      },
+      {
+        "screenId": "12",
+        "keyword_id": 80,
+        "keyword_name": "lblViewPlans",
+        "keyword_value": "Pl\u00e4ne ansehen"
+      },
+      {
+        "screenId": "12",
+        "keyword_id": 81,
+        "keyword_name": "lblYourPlanValid",
+        "keyword_value": "dein Plan g\u00fcltig"
+      },
+      {
+        "screenId": "12",
+        "keyword_id": 82,
+        "keyword_name": "lblCancelSubscription",
+        "keyword_value": "Abonnement k\u00fcndigen"
+      },
+      {
+        "screenId": "12",
+        "keyword_id": 83,
+        "keyword_name": "lblTo",
+        "keyword_value": "Top Fitness-Lekt\u00fcre"
+      },
+      {
+        "screenId": "12",
+        "keyword_id": 201,
+        "keyword_name": "lblBuyNow",
+        "keyword_value": "Jetzt kaufen"
+      },
+      {
+        "screenId": "12",
+        "keyword_id": 203,
+        "keyword_name": "lblBmi",
+        "keyword_value": "BMI"
+      }
+    ]
+  },
+  {
+    "screenID": "13",
+    "ScreenName": "ExerciseDetailScreen",
+    "keyword_data": [
+      {
+        "screenId": "13",
+        "keyword_id": 84,
+        "keyword_name": "lblNoSetsMsg",
+        "keyword_value": "Kann aufgrund leerer S\u00e4tze nicht fortfahren"
+      },
+      {
+        "screenId": "13",
+        "keyword_id": 85,
+        "keyword_name": "lblStartExercise",
+        "keyword_value": "\u00dcbung starten"
+      },
+      {
+        "screenId": "13",
+        "keyword_id": 86,
+        "keyword_name": "lblBodyParts",
+        "keyword_value": "K\u00f6rperteile"
+      },
+      {
+        "screenId": "13",
+        "keyword_id": 87,
+        "keyword_name": "lblEquipments",
+        "keyword_value": "Ausr\u00fcstung"
+      },
+      {
+        "screenId": "13",
+        "keyword_id": 218,
+        "keyword_name": "lblSets",
+        "keyword_value": "S\u00e4tze"
+      },
+      {
+        "screenId": "13",
+        "keyword_id": 219,
+        "keyword_name": "lblReps",
+        "keyword_value": "Wdh"
+      },
+      {
+        "screenId": "13",
+        "keyword_id": 220,
+        "keyword_name": "lblSecond",
+        "keyword_value": "Sekunde"
+      },
+      {
+        "screenId": "13",
+        "keyword_id": 222,
+        "keyword_name": "lblTenSecondRemaining",
+        "keyword_value": "zehn Sekunden verbleibend"
+      },
+      {
+        "screenId": "13",
+        "keyword_id": 223,
+        "keyword_name": "lblThree",
+        "keyword_value": "Drei"
+      },
+      {
+        "screenId": "13",
+        "keyword_id": 224,
+        "keyword_name": "lblTwo",
+        "keyword_value": "Zwei"
+      },
+      {
+        "screenId": "13",
+        "keyword_id": 225,
+        "keyword_name": "lblOne",
+        "keyword_value": "Eins"
+      },
+      {
+        "screenId": "13",
+        "keyword_id": 226,
+        "keyword_name": "lblEnterReminderName",
+        "keyword_value": "Erinnerungsname eingeben"
+      },
+      {
+        "screenId": "13",
+        "keyword_id": 227,
+        "keyword_name": "lblEnterDescription",
+        "keyword_value": "Beschreibung eingeben"
+      },
+      {
+        "screenId": "8",
+        "keyword_id": 240,
+        "keyword_name": "lblExerciseDone",
+        "keyword_value": "\u00dcbung erledigt"
+      }
+    ]
+  },
+  {
+    "screenID": "14",
+    "ScreenName": "PaymentScreen",
+    "keyword_data": [
+      {
+        "screenId": "14",
+        "keyword_id": 88,
+        "keyword_name": "lblSuccess",
+        "keyword_value": "Erfolg"
+      },
+      {
+        "screenId": "14",
+        "keyword_id": 89,
+        "keyword_name": "lblSuccessMsg",
+        "keyword_value": "Erfolgreich erledigt :)"
+      },
+      {
+        "screenId": "14",
+        "keyword_id": 90,
+        "keyword_name": "lblPaymentFailed",
+        "keyword_value": "Zahlung fehlgeschlagen"
+      },
+      {
+        "screenId": "14",
+        "keyword_id": 91,
+        "keyword_name": "lblPayments",
+        "keyword_value": "Zahlungen"
+      },
+      {
+        "screenId": "14",
+        "keyword_id": 92,
+        "keyword_name": "lblPay",
+        "keyword_value": "Bezahlen"
+      },
+      {
+        "screenId": "14",
+        "keyword_id": 294,
+        "keyword_name": "lblFailed",
+        "keyword_value": "Fehlgeschlagen"
+      },
+      {
+        "screenId": "14",
+        "keyword_id": 295,
+        "keyword_name": "lblPaymentSuccessful",
+        "keyword_value": "Zahlung erfolgreich!"
+      },
+      {
+        "screenId": "14",
+        "keyword_id": 296,
+        "keyword_name": "lblPaymentCancelled",
+        "keyword_value": "Zahlung abgebrochen!"
+      }
+    ]
+  },
+  {
+    "screenID": "15",
+    "ScreenName": "FilterWorkoutScreen",
+    "keyword_data": [
+      {
+        "screenId": "15",
+        "keyword_id": 92,
+        "keyword_name": "lblWorkoutType",
+        "keyword_value": "Workout-Typ"
+      },
+      {
+        "screenId": "15",
+        "keyword_id": 93,
+        "keyword_name": "lblWorkoutLevel",
+        "keyword_value": "Workout-Level"
+      },
+      {
+        "screenId": "15",
+        "keyword_id": 204,
+        "keyword_name": "lblFullBodyWorkout",
+        "keyword_value": "Ganzk\u00f6rpertraining"
+      },
+      {
+        "screenId": "15",
+        "keyword_id": 205,
+        "keyword_name": "lblTypes",
+        "keyword_value": "Typen"
+      },
+      {
+        "screenId": "15",
+        "keyword_id": 206,
+        "keyword_name": "lblClearAll",
+        "keyword_value": "Alle abbrechen"
+      },
+      {
+        "screenId": "15",
+        "keyword_id": 207,
+        "keyword_name": "lblSelectAll",
+        "keyword_value": "Alle ausw\u00e4hlen"
+      },
+      {
+        "screenId": "15",
+        "keyword_id": 208,
+        "keyword_name": "lblShowResult",
+        "keyword_value": "Ergebnis anzeigen"
+      },
+      {
+        "screenId": "15",
+        "keyword_id": 209,
+        "keyword_name": "lblSelectLevels",
+        "keyword_value": "Level ausw\u00e4hlen"
+      },
+      {
+        "screenId": "15",
+        "keyword_id": 221,
+        "keyword_name": "lblWorkoutNoFound",
+        "keyword_value": "Entschuldigung, kein Workout gefunden"
+      }
+    ]
+  },
+  {
+    "screenID": "16",
+    "ScreenName": "DietScreen",
+    "keyword_data": [
+      {
+        "screenId": "16",
+        "keyword_id": 94,
+        "keyword_name": "lblDietCategories",
+        "keyword_value": "Ern\u00e4hrungskategorien"
+      },
+      {
+        "screenId": "16",
+        "keyword_id": 95,
+        "keyword_name": "lblBestDietDiscoveries",
+        "keyword_value": "Beste Ern\u00e4hrungsentdeckungen"
+      },
+      {
+        "screenId": "16",
+        "keyword_id": 96,
+        "keyword_name": "lblDietaryOptions",
+        "keyword_value": "Ern\u00e4hrungsoptionen"
+      },
+      {
+        "screenId": "16",
+        "keyword_id": 97,
+        "keyword_name": "lblResultNoFound",
+        "keyword_value": "Entschuldigung, keine Ergebnisse gefunden"
+      },
+      {
+        "screenId": "16",
+        "keyword_id": 363,
+        "keyword_name": "disclaimer",
+        "keyword_value": "Haftungsausschluss"
+      },
+      {
+        "screenId": "16",
+        "keyword_id": 364,
+        "keyword_name": "viewSourceReference",
+        "keyword_value": "Quellen & Referenzen anzeigen"
+      },
+      {
+        "screenId": "16",
+        "keyword_id": 365,
+        "keyword_name": "sourceReference",
+        "keyword_value": "Quellen & Referenzen"
+      },
+      {
+        "screenId": "16",
+        "keyword_id": 366,
+        "keyword_name": "close",
+        "keyword_value": "Schlie\u00dfen"
+      },
+      {
+        "screenId": "16",
+        "keyword_id": 367,
+        "keyword_name": "dietDesclaimerNote",
+        "keyword_value": "Diese App bietet allgemeine Gesundheits- und Ern\u00e4hrungsinformationen und soll keine professionelle medizinische Beratung ersetzen. "
+      },
+      {
+        "screenId": "16",
+        "keyword_id": 368,
+        "keyword_name": "dietDesclaimerNote2",
+        "keyword_value": " Die Ern\u00e4hrungsbed\u00fcrfnisse variieren, und Sie sollten einen Arzt konsultieren, bevor Sie wesentliche Ern\u00e4hrungs\u00e4nderungen vornehmen."
+      },
+      {
+        "screenId": "16",
+        "keyword_id": 369,
+        "keyword_name": "dietDesclaimerNote3",
+        "keyword_value": " Die pr\u00e4sentierten Informationen basieren auf verf\u00fcgbaren Forschungsergebnissen und sollten nicht als medizinischer Rat betrachtet werden."
+      }
+    ]
+  },
+  {
+    "screenID": "17",
+    "ScreenName": "ProductScreen",
+    "keyword_data": [
+      {
+        "screenId": "17",
+        "keyword_id": 98,
+        "keyword_name": "lblProductCategory",
+        "keyword_value": "Fitness-Zubeh\u00f6r-Kategorie"
+      },
+      {
+        "screenId": "17",
+        "keyword_id": 99,
+        "keyword_name": "lblProductList",
+        "keyword_value": "Fitness-Zubeh\u00f6r"
+      },
+      {
+        "screenId": "17",
+        "keyword_id": 100,
+        "keyword_name": "lblBreak",
+        "keyword_value": "Gl\u00fcckselige Pause \ud83d\ude0a"
+      }
+    ]
+  },
+  {
+    "screenID": "18",
+    "ScreenName": "ProgressScreen",
+    "keyword_data": [
+      {
+        "screenId": "18",
+        "keyword_id": 101,
+        "keyword_name": "lblHeartRate",
+        "keyword_value": "Herzfrequenz"
+      },
+      {
+        "screenId": "18",
+        "keyword_id": 102,
+        "keyword_name": "lblPushUp",
+        "keyword_value": "Liegest\u00fctze in 1 Minute"
+      },
+      {
+        "screenId": "18",
+        "keyword_id": 103,
+        "keyword_name": "lblupdate",
+        "keyword_value": "Aktualisieren"
+      },
+      {
+        "screenId": "18",
+        "keyword_id": 104,
+        "keyword_name": "lblHint",
+        "keyword_value": "50"
+      },
+      {
+        "screenId": "18",
+        "keyword_id": 105,
+        "keyword_name": "lblDate",
+        "keyword_value": "Datum"
+      },
+      {
+        "screenId": "18",
+        "keyword_id": 106,
+        "keyword_name": "lblDelete",
+        "keyword_value": "L\u00f6schen"
+      },
+      {
+        "screenId": "18",
+        "keyword_id": 107,
+        "keyword_name": "lblDeleteAccountMSg",
+        "keyword_value": "Bist du sicher, dass du l\u00f6schen m\u00f6chtest"
+      },
+      {
+        "screenId": "18",
+        "keyword_id": 108,
+        "keyword_name": "lblDeleteMsg",
+        "keyword_value": "Bist du sicher, dass du dein Konto dauerhaft l\u00f6schen m\u00f6chtest?"
+      },
+      {
+        "screenId": "18",
+        "keyword_id": 109,
+        "keyword_name": "lblDeleteAccount",
+        "keyword_value": "Konto l\u00f6schen"
+      },
+      {
+        "screenId": "18",
+        "keyword_id": 216,
+        "keyword_name": "lblAdd",
+        "keyword_value": "Hinzuf\u00fcgen"
+      },
+      {
+        "screenId": "18",
+        "keyword_id": 239,
+        "keyword_name": "lblSteps",
+        "keyword_value": "Schritte"
+      }
+    ]
+  },
+  {
+    "screenID": "19",
+    "ScreenName": "ProfileScreen",
+    "keyword_data": [
+      {
+        "screenId": "19",
+        "keyword_id": 110,
+        "keyword_name": "lblBlog",
+        "keyword_value": "Blogs"
+      },
+      {
+        "screenId": "19",
+        "keyword_id": 111,
+        "keyword_name": "lblFavoriteWorkoutAndNutristions",
+        "keyword_value": "Favoriten Workout & Ern\u00e4hrung"
+      },
+      {
+        "screenId": "19",
+        "keyword_id": 112,
+        "keyword_name": "lblDailyReminders",
+        "keyword_value": "T\u00e4gliche Erinnerungen"
+      },
+      {
+        "screenId": "19",
+        "keyword_id": 113,
+        "keyword_name": "lblPlan",
+        "keyword_value": "Zugewiesenes Workout & Ern\u00e4hrung"
+      },
+      {
+        "screenId": "19",
+        "keyword_id": 114,
+        "keyword_name": "lblSettings",
+        "keyword_value": "Einstellungen"
+      },
+      {
+        "screenId": "19",
+        "keyword_id": 115,
+        "keyword_name": "lblAboutApp",
+        "keyword_value": "\u00dcber die App"
+      },
+      {
+        "screenId": "19",
+        "keyword_id": 116,
+        "keyword_name": "lblLogout",
+        "keyword_value": "Abmelden"
+      },
+      {
+        "screenId": "19",
+        "keyword_id": 117,
+        "keyword_name": "lblLogoutMsg",
+        "keyword_value": "Bist du sicher, dass du dich jetzt abmelden m\u00f6chtest?"
+      },
+      {
+        "screenId": "19",
+        "keyword_id": 118,
+        "keyword_name": "lblPrivacyPolicy",
+        "keyword_value": "Datenschutzerkl\u00e4rung"
+      },
+      {
+        "screenId": "19",
+        "keyword_id": 119,
+        "keyword_name": "lblTermsOfServices",
+        "keyword_value": "Nutzungsbedingungen"
+      },
+      {
+        "screenId": "19",
+        "keyword_id": 120,
+        "keyword_name": "lblAboutUs",
+        "keyword_value": "\u00dcber uns"
+      },
+      {
+        "screenId": "19",
+        "keyword_id": 121,
+        "keyword_name": "lblTopFitnessReads",
+        "keyword_value": "Top Fitness-Lekt\u00fcre"
+      },
+      {
+        "screenId": "19",
+        "keyword_id": 122,
+        "keyword_name": "lblTrendingBlogs",
+        "keyword_value": "Trend-Blogs"
+      },
+      {
+        "screenId": "19",
+        "keyword_id": 123,
+        "keyword_name": "lblBlogNoFound",
+        "keyword_value": "Entschuldigung, kein Blog gefunden"
+      },
+      {
+        "screenId": "19",
+        "keyword_id": 124,
+        "keyword_name": "lblFollowUs",
+        "keyword_value": "Folge uns"
+      },
+      {
+        "screenId": "19",
+        "keyword_id": 211,
+        "keyword_name": "lblEveryday",
+        "keyword_value": "Jeden Tag"
+      },
+      {
+        "screenId": "19",
+        "keyword_id": 212,
+        "keyword_name": "lblReminderName",
+        "keyword_value": "Erinnerungsname"
+      },
+      {
+        "screenId": "19",
+        "keyword_id": 213,
+        "keyword_name": "lblDescription",
+        "keyword_value": "Beschreibung"
+      },
+      {
+        "screenId": "19",
+        "keyword_id": 354,
+        "keyword_name": "lblPostBmk",
+        "keyword_value": "Beitrag Lesezeichen"
+      },
+      {
+        "screenId": "19",
+        "keyword_id": 355,
+        "keyword_name": "lblWOHtr",
+        "keyword_value": "Workout-Verlauf"
+      }
+    ]
+  },
+  {
+    "screenID": "20",
+    "ScreenName": "SettingScreen",
+    "keyword_data": [
+      {
+        "screenId": "20",
+        "keyword_id": 125,
+        "keyword_name": "lblMetricsSettings",
+        "keyword_value": "Metrik-Einstellungen"
+      },
+      {
+        "screenId": "20",
+        "keyword_id": 126,
+        "keyword_name": "lblSelectLanguage",
+        "keyword_value": "Sprache w\u00e4hlen"
+      },
+      {
+        "screenId": "20",
+        "keyword_id": 127,
+        "keyword_name": "lblAppThemes",
+        "keyword_value": "App-Designs"
+      },
+      {
+        "screenId": "20",
+        "keyword_id": 128,
+        "keyword_name": "lblChangePassword",
+        "keyword_value": "Passwort \u00e4ndern"
+      },
+      {
+        "screenId": "20",
+        "keyword_id": 129,
+        "keyword_name": "lblLight",
+        "keyword_value": "Hell"
+      },
+      {
+        "screenId": "20",
+        "keyword_id": 130,
+        "keyword_name": "lblDark",
+        "keyword_value": "Dunkel"
+      },
+      {
+        "screenId": "20",
+        "keyword_id": 131,
+        "keyword_name": "lblSystemDefault",
+        "keyword_value": "Systemstandard"
+      },
+      {
+        "screenId": "20",
+        "keyword_id": 132,
+        "keyword_name": "lblSelectTheme",
+        "keyword_value": "Design"
+      },
+      {
+        "screenId": "20",
+        "keyword_id": 133,
+        "keyword_name": "lblCurrentPassword",
+        "keyword_value": "Aktuelles Passwort"
+      },
+      {
+        "screenId": "20",
+        "keyword_id": 134,
+        "keyword_name": "lblEnterCurrentPwd",
+        "keyword_value": "Aktuelles Passwort eingeben"
+      },
+      {
+        "screenId": "20",
+        "keyword_id": 135,
+        "keyword_name": "lblNewPassword",
+        "keyword_value": "Neues Passwort"
+      },
+      {
+        "screenId": "20",
+        "keyword_id": 136,
+        "keyword_name": "lblPasswordMsg",
+        "keyword_value": "Dein neues Passwort muss sich vom alten Passwort unterscheiden"
+      },
+      {
+        "screenId": "20",
+        "keyword_id": 137,
+        "keyword_name": "lblEnterNewPwd",
+        "keyword_value": "Neues Passwort eingeben"
+      },
+      {
+        "screenId": "20",
+        "keyword_id": 139,
+        "keyword_name": "lblSubmit",
+        "keyword_value": "Absenden"
+      },
+      {
+        "screenId": "20",
+        "keyword_id": 140,
+        "keyword_name": "lblIdealWeight",
+        "keyword_value": "Idealgewicht"
+      },
+      {
+        "screenId": "20",
+        "keyword_id": 141,
+        "keyword_name": "lblBmr",
+        "keyword_value": "BMR"
+      },
+      {
+        "screenId": "20",
+        "keyword_id": 142,
+        "keyword_name": "lblTotalSteps",
+        "keyword_value": "Gesamtschritte"
+      },
+      {
+        "screenId": "20",
+        "keyword_id": 200,
+        "keyword_name": "lblForgotPwdMsg",
+        "keyword_value": "Bitte gib deine E-Mail-Adresse ein, um das Zur\u00fccksetzen des Passworts anzufordern"
+      },
+      {
+        "screenId": "20",
+        "keyword_id": 236,
+        "keyword_name": "lblCancel",
+        "keyword_value": "Abbrechen"
+      }
+    ]
+  },
+  {
+    "screenID": "21",
+    "ScreenName": "ChattingImageScreen",
+    "keyword_data": [
+      {
+        "screenId": "21",
+        "keyword_id": 143,
+        "keyword_name": "lblChatConfirmMsg",
+        "keyword_value": "M\u00f6chtest du die Konversationen l\u00f6schen?"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 144,
+        "keyword_name": "lblYes",
+        "keyword_value": "Ja"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 145,
+        "keyword_name": "lblNo",
+        "keyword_value": "Nein"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 146,
+        "keyword_name": "lblFitBot",
+        "keyword_value": "FitBot"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 147,
+        "keyword_name": "lblClearConversion",
+        "keyword_value": "Konversation l\u00f6schen"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 148,
+        "keyword_name": "lblChatHintText",
+        "keyword_value": "Wie kann ich dir helfen..."
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 149,
+        "keyword_name": "lblCopiedToClipboard",
+        "keyword_value": "In die Zwischenablage kopiert"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 150,
+        "keyword_name": "lblQue1",
+        "keyword_value": "Wie kann ich als Anf\u00e4nger eine Fitnessroutine beginnen?"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 151,
+        "keyword_name": "lblQue2",
+        "keyword_value": "Was sind gesunde Ern\u00e4hrungstipps f\u00fcr Fitness und Gewichtsmanagement?"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 152,
+        "keyword_name": "lblQue3",
+        "keyword_value": "Was ist der beste Weg, um durch Sport und Ern\u00e4hrung Gewicht zu verlieren?"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 153,
+        "keyword_name": "lblG",
+        "keyword_value": "g"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 154,
+        "keyword_name": "lblMainGoal",
+        "keyword_value": "Was ist dein Hauptziel?"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 155,
+        "keyword_name": "lblHowExperienced",
+        "keyword_value": "Wie erfahren bist du mit Fitness?"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 157,
+        "keyword_name": "lblHoweEquipment",
+        "keyword_value": "Welche Ausr\u00fcstung hast du?"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 158,
+        "keyword_name": "lblHoweOftenWorkout",
+        "keyword_value": "Wie oft m\u00f6chtest du trainieren?"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 245,
+        "keyword_name": "lblFinish",
+        "keyword_value": "Beenden"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 160,
+        "keyword_name": "lblProgression",
+        "keyword_value": "Fortschritt"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 161,
+        "keyword_name": "lblEasyHabit",
+        "keyword_value": "Leicht zur Gewohnheit zu machen"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 162,
+        "keyword_name": "lblRecommend",
+        "keyword_value": "Wir empfehlen"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 163,
+        "keyword_name": "lblTimesWeek",
+        "keyword_value": "Mal/Woche trainieren wollen"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 164,
+        "keyword_name": "lblOnlyTimesWeek",
+        "keyword_value": "Mal/Woche"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 165,
+        "keyword_name": "lblUsernameShouldNotContainSpace",
+        "keyword_value": "Benutzername darf keine Leerzeichen enthalten"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 166,
+        "keyword_name": "lblMinimumPasswordLengthShouldBe",
+        "keyword_value": "Mindestpasswortl\u00e4nge sollte sein"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 167,
+        "keyword_name": "lblInternetIsConnected",
+        "keyword_value": "Internet ist verbunden."
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 168,
+        "keyword_name": "lblNoDurationMsg",
+        "keyword_value": "Kann aufgrund leerer Dauer nicht fortfahren"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 170,
+        "keyword_name": "lblErrorNotAllow",
+        "keyword_value": "Entschuldigung, du bist nicht berechtigt"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 171,
+        "keyword_name": "lblPleaseTryAgain",
+        "keyword_value": "Bitte versuche es erneut"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 172,
+        "keyword_name": "lblInvalidUrl",
+        "keyword_value": "Ung\u00fcltige URL"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 173,
+        "keyword_name": "lblCalories",
+        "keyword_value": "Kalorien"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 174,
+        "keyword_name": "lblCarbs",
+        "keyword_value": "Kohlenhydrate"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 175,
+        "keyword_name": "lblFat",
+        "keyword_value": "Fett"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 176,
+        "keyword_name": "lblProtein",
+        "keyword_value": "Protein"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 178,
+        "keyword_name": "lblKcal",
+        "keyword_value": "Kcal"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 179,
+        "keyword_name": "lblIngredients",
+        "keyword_value": "Zutaten"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 180,
+        "keyword_name": "lblInstruction",
+        "keyword_value": "Anleitung"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 181,
+        "keyword_name": "lblNoInternet",
+        "keyword_value": "Kein Internet"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 234,
+        "keyword_name": "lblFavourite",
+        "keyword_value": "Favorit"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 235,
+        "keyword_name": "lblStore",
+        "keyword_value": "Store"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 237,
+        "keyword_name": "lblPro",
+        "keyword_value": "Pro"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 283,
+        "keyword_name": "lblNoConversationFound",
+        "keyword_value": "Keine Konversation gefunden"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 284,
+        "keyword_name": "lblViewContact",
+        "keyword_value": "Kontakt anzeigen"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 285,
+        "keyword_name": "lblUnblock",
+        "keyword_value": "Entblocken"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 286,
+        "keyword_name": "lblBlock",
+        "keyword_value": "Blockieren"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 287,
+        "keyword_name": "lblClearChat",
+        "keyword_value": "Chat l\u00f6schen"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 288,
+        "keyword_name": "lblChatCleared",
+        "keyword_value": "Chat gel\u00f6scht"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 289,
+        "keyword_name": "lblBlockMsg",
+        "keyword_value": "Blockierte Kontakte k\u00f6nnen dich nicht mehr anrufen oder dir Nachrichten senden."
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 290,
+        "keyword_name": "lblOnline",
+        "keyword_value": "Online"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 291,
+        "keyword_name": "lblLastSeen",
+        "keyword_value": "Zuletzt gesehen"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 292,
+        "keyword_name": "lblSearchHere",
+        "keyword_value": "Hier suchen"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 293,
+        "keyword_name": "lblNewChat",
+        "keyword_value": "Neuer Chat"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 297,
+        "keyword_name": "lblDeleteChat",
+        "keyword_value": "Chat l\u00f6schen"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 298,
+        "keyword_name": "lblDeleteDialogTitle",
+        "keyword_value": "Alle Chats werden gel\u00f6scht"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 299,
+        "keyword_name": "lblChatDeleted",
+        "keyword_value": "Chat gel\u00f6scht"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 300,
+        "keyword_name": "lblDeleteMessage",
+        "keyword_value": "Nachricht l\u00f6schen"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 301,
+        "keyword_name": "lblChat",
+        "keyword_value": "Chat"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 302,
+        "keyword_name": "lblMinRead",
+        "keyword_value": "Min. Lesezeit"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 305,
+        "keyword_name": "lblToSendMsg",
+        "keyword_value": "um eine Nachricht zu senden"
+      },
+      {
+        "screenId": "21",
+        "keyword_id": 306,
+        "keyword_name": "lblMsg",
+        "keyword_value": "Nachricht"
+      }
+    ]
+  },
+  {
+    "screenID": "22",
+    "ScreenName": "OTPScreen",
+    "keyword_data": [
+      {
+        "screenId": "22",
+        "keyword_id": 190,
+        "keyword_name": "lblContinueWithPhone",
+        "keyword_value": "Mit Telefon fortfahren"
+      },
+      {
+        "screenId": "22",
+        "keyword_id": 191,
+        "keyword_name": "lblRcvCode",
+        "keyword_value": "Du erh\u00e4ltst als n\u00e4chstes einen 6-stelligen Code zur Best\u00e4tigung."
+      },
+      {
+        "screenId": "22",
+        "keyword_id": 192,
+        "keyword_name": "lblVerifyOTP",
+        "keyword_value": "OTP-Verifizierung"
+      },
+      {
+        "screenId": "22",
+        "keyword_id": 193,
+        "keyword_name": "lblVerifyProceed",
+        "keyword_value": "Verifizieren & Fortfahren"
+      },
+      {
+        "screenId": "22",
+        "keyword_id": 194,
+        "keyword_name": "lblCode",
+        "keyword_value": "Wir haben den Verifizierungscode gesendet an"
+      },
+      {
+        "screenId": "22",
+        "keyword_id": 195,
+        "keyword_name": "lblMonthly",
+        "keyword_value": "Monatlich"
+      },
+      {
+        "screenId": "22",
+        "keyword_id": 214,
+        "keyword_name": "lblFav",
+        "keyword_value": "Bevorzugte Workouts & Ern\u00e4hrung"
+      },
+      {
+        "screenId": "22",
+        "keyword_id": 217,
+        "keyword_name": "lblEnterText",
+        "keyword_value": "Bitte gib etwas Text ein"
+      },
+      {
+        "screenId": "22",
+        "keyword_id": 228,
+        "keyword_name": "lblErrorThisFiledIsRequired",
+        "keyword_value": "Dieses Feld ist erforderlich"
+      },
+      {
+        "screenId": "22",
+        "keyword_id": 229,
+        "keyword_name": "lblSomethingWentWrong",
+        "keyword_value": "Etwas ist schiefgelaufen"
+      },
+      {
+        "screenId": "22",
+        "keyword_id": 230,
+        "keyword_name": "lblErrorInternetNotAvailable",
+        "keyword_value": "Dein Internet funktioniert nicht"
+      },
+      {
+        "screenId": "22",
+        "keyword_id": 233,
+        "keyword_name": "lblContinue",
+        "keyword_value": "Weiter"
+      }
+    ]
+  },
+  {
+    "screenID": "23",
+    "ScreenName": "ScheduleScreen",
+    "keyword_data": [
+      {
+        "screenId": "23",
+        "keyword_id": 242,
+        "keyword_name": "lblSchedule",
+        "keyword_value": "Zeitplan"
+      },
+      {
+        "screenId": "23",
+        "keyword_id": 243,
+        "keyword_name": "lblChangeView",
+        "keyword_value": "Kalenderansicht \u00e4ndern"
+      },
+      {
+        "screenId": "23",
+        "keyword_id": 244,
+        "keyword_name": "lblJoin",
+        "keyword_value": "Beitreten"
+      },
+      {
+        "screenId": "23",
+        "keyword_id": 303,
+        "keyword_name": "lblFree",
+        "keyword_value": "Kostenlos"
+      },
+      {
+        "screenId": "23",
+        "keyword_id": 304,
+        "keyword_name": "lblPurchases",
+        "keyword_value": "K\u00e4ufe"
+      }
+    ]
+  },
+  {
+    "screenID": "24",
+    "ScreenName": "CommunityScreen",
+    "keyword_data": [
+      {
+        "screenId": "24",
+        "keyword_id": 310,
+        "keyword_name": "lblCommunity",
+        "keyword_value": "Community"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 311,
+        "keyword_name": "lblReportPost",
+        "keyword_value": "Diesen Beitrag melden"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 312,
+        "keyword_name": "lblEditPost",
+        "keyword_value": "Beitrag bearbeiten"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 313,
+        "keyword_name": "lblDeletePost",
+        "keyword_value": "Bist du sicher, dass du diesen Beitrag l\u00f6schen m\u00f6chtest?"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 314,
+        "keyword_name": "lblDelPost",
+        "keyword_value": "Beitrag l\u00f6schen"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 315,
+        "keyword_name": "gotoProfile",
+        "keyword_value": "Zum Profil gehen"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 316,
+        "keyword_name": "lblNoPost",
+        "keyword_value": "Kein Beitrag verf\u00fcgbar."
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 317,
+        "keyword_name": "lblComments",
+        "keyword_value": "Kommentare"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 318,
+        "keyword_name": "lblUpdate",
+        "keyword_value": "Aktualisieren"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 319,
+        "keyword_name": "lblReply",
+        "keyword_value": "Antworten"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 320,
+        "keyword_name": "lblViewR",
+        "keyword_value": "Antwort anzeigen"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 321,
+        "keyword_name": "lblHideR",
+        "keyword_value": "Antwort verbergen"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 322,
+        "keyword_name": "lblUpComments",
+        "keyword_value": "Kommentar aktualisieren"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 323,
+        "keyword_name": "lblAddComments",
+        "keyword_value": "Einen Kommentar hinzuf\u00fcgen"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 324,
+        "keyword_name": "lblReports",
+        "keyword_value": "Melden"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 325,
+        "keyword_name": "lblRepoDes",
+        "keyword_value": "Meldungsbeschreibung"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 327,
+        "keyword_name": "lblRepo",
+        "keyword_value": "Gemeldet:"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 328,
+        "keyword_name": "finishProfileSetting",
+        "keyword_value": "Schlie\u00dfe die Einrichtung deines Profils ab"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 326,
+        "keyword_name": "lblChoseVideo",
+        "keyword_value": "Video w\u00e4hlen"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 329,
+        "keyword_name": "lblMaxVideoMsg",
+        "keyword_value": "Videogr\u00f6\u00dfe \u00fcberschreitet 30 MB. Bitte w\u00e4hle ein kleineres Video."
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 330,
+        "keyword_name": "lblNewPost",
+        "keyword_value": "Neuer Beitrag"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 331,
+        "keyword_name": "WriteSomeThing",
+        "keyword_value": "schreibe hier etwas...."
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 332,
+        "keyword_name": "lblEditImg",
+        "keyword_value": "Bild bearbeiten"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 333,
+        "keyword_name": "lblEditVid",
+        "keyword_value": "Video bearbeiten"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 334,
+        "keyword_name": "lblSelectImg",
+        "keyword_value": "Ausgew\u00e4hltes Bild:"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 335,
+        "keyword_name": "lblSelectVid",
+        "keyword_value": "Video erfolgreich ausgew\u00e4hlt."
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 336,
+        "keyword_name": "lblEmptyMsg",
+        "keyword_value": "Bitte Inhalt hinzuf\u00fcgen"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 337,
+        "keyword_name": "lblAddImg",
+        "keyword_value": "Bild hinzuf\u00fcgen"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 338,
+        "keyword_name": "lblAddVid",
+        "keyword_value": "Video hinzuf\u00fcgen"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 339,
+        "keyword_name": "lblSharePost",
+        "keyword_value": "Beitrag teilen"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 340,
+        "keyword_name": "lblCamera",
+        "keyword_value": "Kamera"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 341,
+        "keyword_name": "lblChoseImg",
+        "keyword_value": "Bild w\u00e4hlen"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 342,
+        "keyword_name": "lblRecord",
+        "keyword_value": "Aufnehmen"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 343,
+        "keyword_name": "lblPost",
+        "keyword_value": "Posten"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 344,
+        "keyword_name": "edtCmt",
+        "keyword_value": "Kommentar bearbeiten"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 345,
+        "keyword_name": "edtRpl",
+        "keyword_value": "Antwort bearbeiten"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 346,
+        "keyword_name": "dltRpl",
+        "keyword_value": "Antwort l\u00f6schen"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 347,
+        "keyword_name": "dltCmt",
+        "keyword_value": "Kommentar l\u00f6schen"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 348,
+        "keyword_name": "share",
+        "keyword_value": "Teilen"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 349,
+        "keyword_name": "posted",
+        "keyword_value": "Gepostet"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 350,
+        "keyword_name": "lblCmt",
+        "keyword_value": "Kommentar"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 351,
+        "keyword_name": "lblLike",
+        "keyword_value": "Gef\u00e4llt mir"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 352,
+        "keyword_name": "lblLikes",
+        "keyword_value": "Gef\u00e4llt mir Angaben"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 353,
+        "keyword_name": "lblUMedia",
+        "keyword_value": "Medien hochladen"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 356,
+        "keyword_name": "lblOpen",
+        "keyword_value": "\u00d6ffnen"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 357,
+        "keyword_name": "lblPermissionDescription",
+        "keyword_value": "Medienzugriffsberechtigung ist erforderlich, um Dateien auszuw\u00e4hlen. Bitte in den Einstellungen aktivieren."
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 358,
+        "keyword_name": "confirmDeleteComment",
+        "keyword_value": "Bist du sicher, dass du deinen Kommentar l\u00f6schen m\u00f6chtest?"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 359,
+        "keyword_name": "confirmDeleteCommentReply",
+        "keyword_value": "Bist du sicher, dass du deine Antwort l\u00f6schen m\u00f6chtest?"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 360,
+        "keyword_name": "checkOutPost",
+        "keyword_value": "Schau dir unseren Beitrag an:"
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 361,
+        "keyword_name": "readMore",
+        "keyword_value": "Mehr lesen.."
+      },
+      {
+        "screenId": "24",
+        "keyword_id": 362,
+        "keyword_name": "readLess",
+        "keyword_value": "Weniger lesen.."
+      }
+    ]
+  }
+]

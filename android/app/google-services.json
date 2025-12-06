@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "454489451642",
+    "project_id": "vitoai",
+    "storage_bucket": "vitoai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:454489451642:android:1bd2ed5ff9d0d86deb1fc3",
+        "android_client_info": {
+          "package_name": "com.vitoai.fitness"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "454489451642-nm26ku5s54fcr8fmdit4a1cn85q34j20.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.vitoai.fitness",
+            "certificate_hash": "336bd03f4834d3437cd6f402282fc0e35c9b0f82"
+          }
+        },
+        {
+          "client_id": "454489451642-qk8cvghuntibl1fhi6560n0j9qe9g110.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQq8QYY2MHHLSAwjbkxRwiyzzybqqkkyw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "454489451642-qk8cvghuntibl1fhi6560n0j9qe9g110.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

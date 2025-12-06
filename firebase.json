@@ -1,0 +1,8 @@
+{
+  "firestore": {
+    "database": "vitoai",
+    "location": "europe-west4",
+    "rules": "'/Users/rebelldesign/fitness/FlutterCode/MightyFitness/mightyfitness_flutter-1/firestore.rules'",
+    "indexes": "'/Users/rebelldesign/fitness/FlutterCode/MightyFitness/mightyfitness_flutter-1/firestore.indexes.json'"
+  }
+}

@@ -1,0 +1,89 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // ============================================
+    // USER PROFILES
+    // ============================================
+    match /users/{userId} {
+      // Jeder eingeloggte User kann alle Profile lesen
+      allow read: if request.auth != null;
+      // Nur der Besitzer kann sein Profil bearbeiten
+      allow write: if request.auth.uid == userId;
+    }
+    
+    // ============================================
+    // USER WORKOUT PROGRESS
+    // ============================================
+    match /user_workouts/{userId}/{document=**} {
+      // Nur der Besitzer kann seine Workouts lesen/schreiben
+      allow read, write: if request.auth.uid == userId;
+    }
+    
+    // ============================================
+    // USER PROGRESS PHOTOS
+    // ============================================
+    match /user_progress/{userId}/photos/{photoId} {
+      // Nur der Besitzer
+      allow read, write: if request.auth.uid == userId;
+    }
+    
+    // ============================================
+    // WORKOUTS (APP DATA)
+    // ============================================
+    match /workouts/{workoutId} {
+      // Alle können lesen (Workout-Library)
+      allow read: if true;
+      // Nur Admins können schreiben (später anpassen)
+      allow write: if false;
+    }
+    
+    // ============================================
+    // DIET PLANS
+    // ============================================
+    match /diet_plans/{planId} {
+      allow read: if true;
+      allow write: if false;
+    }
+    
+    // ============================================
+    // COMMUNITY POSTS
+    // ============================================
+    match /community_posts/{postId} {
+      // Alle können lesen
+      allow read: if true;
+      // Nur eingeloggte User können erstellen
+      allow create: if request.auth != null
+                    && request.resource.data.userId == request.auth.uid;
+      // Nur der Autor kann bearbeiten/löschen
+      allow update, delete: if request.auth.uid == resource.data.userId;
+    }
+    
+    // ============================================
+    // COMMENTS
+    // ============================================
+    match /community_posts/{postId}/comments/{commentId} {
+      allow read: if true;
+      allow create: if request.auth != null
+                    && request.resource.data.userId == request.auth.uid;
+      allow update, delete: if request.auth.uid == resource.data.userId;
+    }
+    
+    // ============================================
+    // SUBSCRIPTIONS
+    // ============================================
+    match /subscriptions/{userId} {
+      allow read: if request.auth.uid == userId;
+      // Write nur durch Cloud Functions (später)
+      allow write: if false;
+    }
+    
+    // ============================================
+    // ANALYTICS / STATS (Read-Only)
+    // ============================================
+    match /stats/{document=**} {
+      allow read: if request.auth != null;
+      allow write: if false;
+    }
+  }
+}
